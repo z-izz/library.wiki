@@ -11,7 +11,7 @@ HFS devices are defined by a `Rary.HFS.HFSDevice` class. `HFSDevice` provides a 
 * `bool SupportsStdout` - If you are going to make a `Stdout()` override, then set this to true. This is to prevent user confusion when interacting with a device does nothing.
 * `bool SupportsStdin` - If you are going to make a `Stdin()` override, then set this to true. This is to prevent user confusion when interacting with a device does nothing.
 * `string stdout()` - This is what your device will return when your device is being read from.
-* `void stdin()` - This is what your device will do when your device is being written to.
+* `void stdin(string input)` - This is what your device will do when your device is being written to.
 
 ## Making an `HFSDevice` override
 > For this example, we will be using `Rary.HFS.HFSDevices.HFSTextModeDevice`.
