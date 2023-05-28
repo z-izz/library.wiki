@@ -12,8 +12,8 @@ The high-res console is handled by `Rary.GL.Terminal`. And it's designed so it c
 * `Rary.GL.Fonts.Font font` - The font that this terminal should draw with.
 * `int CursorX` - Cursor X position, in pixels. Offset by Carriage return margins. Default is 0.
 * `int CursorY` - Cursor Y position, in pixels. Offset by Carriage return margins. Default is 0.
-* `ushort maxX` - Maximum X position, in pixels. Offset by Carriage return margins. Default is 0.
-* `ushort maxY` - Maximum Y position, in pixels. Offset by Carriage return margins. Default is 0.
+* `ushort maxX` - Maximum X position, in pixels. Offset by Carriage return margins. Default is canvas width.
+* `ushort maxY` - Maximum Y position, in pixels. Offset by Carriage return margins. Default is canvas height.
 * `int CRLeftMargin` - Carriage return left margin, basically where should lines start horizontally.
 * `int CRTopMargin` - Carriage return top margin, basically where should lines start vertically.
 * `Rary.GL.Color ForegroundC` - Foreground color of the text produced by this terminal.
